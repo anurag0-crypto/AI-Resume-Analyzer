@@ -1,0 +1,23 @@
+Frontend Developer (React), Pinboard Labs
+
+About the role
+Pinboard Labs builds collaboration tools for small design teams. You will build and maintain user facing features in our main React application, working closely with our design team to ship polished, responsive interfaces.
+
+What you will do
+Build reusable React components using TypeScript.
+Translate Figma designs into pixel accurate, responsive code.
+Integrate with REST APIs and handle loading, error, and empty states properly.
+Write tests for the components you build.
+Participate in code review and help keep the codebase consistent.
+
+What we are looking for
+0 to 2 years of experience, new graduates welcome.
+Strong fundamentals in React and TypeScript.
+Comfortable with responsive, mobile first design.
+Familiarity with Figma or a similar design tool.
+Basic testing experience, any framework.
+
+Nice to have
+Experience with Tailwind CSS or a similar utility first framework.
+Experience with canvas based or animation heavy interfaces.
+Contributions to an open source frontend project.

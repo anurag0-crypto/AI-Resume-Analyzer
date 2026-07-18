@@ -1,0 +1,23 @@
+Business Analyst, Northfield Retail
+
+About the role
+Northfield Retail operates a chain of supermarkets. You will support store operations and category management teams with regular reporting and ad hoc analysis, helping the business make faster, better informed decisions.
+
+What you will do
+Build and maintain recurring Power BI dashboards for store performance.
+Write SQL queries against our sales and inventory database.
+Clean and validate data from multiple store systems before reporting.
+Present findings clearly to store operations managers.
+Flag data quality issues and unusual patterns proactively.
+
+What we are looking for
+Bachelor's degree in any field, business or analytics background preferred.
+Working knowledge of Excel, including pivot tables and lookups.
+Basic to intermediate SQL.
+Experience with Power BI or a similar BI tool.
+Strong attention to detail and clear communication skills.
+
+Nice to have
+Experience presenting analysis to non technical stakeholders.
+Any exposure to Python for data cleaning.
+Retail or FMCG industry experience.

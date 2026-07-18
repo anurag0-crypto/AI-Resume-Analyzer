@@ -1,0 +1,23 @@
+Junior GenAI Engineer, NimbusAI Labs
+
+About the role
+You will help design and ship LLM powered features, including retrieval augmented generation pipelines and lightweight agent workflows. You will work closely with senior engineers to take prototypes from notebook to production.
+
+What you will do
+Build and maintain RAG pipelines including chunking, embedding, and retrieval tuning.
+Design prompts and evaluate their outputs against real examples.
+Implement tool calling and simple multi agent workflows using Python.
+Work with vector databases such as ChromaDB or Pinecone.
+Write clean, tested Python code and deploy small services.
+
+What we are looking for
+Bachelor's degree in Computer Science or a related field, or equivalent practical experience.
+Solid Python fundamentals.
+Hands on experience with an LLM API such as OpenAI, Anthropic, or Groq.
+Familiarity with RAG concepts, embeddings, and vector search.
+Comfortable with Git and basic Docker.
+
+Nice to have
+Experience with LangChain, LangGraph, or a similar orchestration library.
+Experience deploying a Streamlit or FastAPI app.
+Familiarity with evaluating LLM output quality.

@@ -1,0 +1,23 @@
+Backend Developer (Python/Django), Cartwheel Logistics
+
+About the role
+Cartwheel Logistics builds software for last mile delivery fleets. You will help design and build the APIs and services that power our dispatch and tracking systems, working in a small team that owns its services end to end, including deployment.
+
+What you will do
+Design and build REST APIs using Django or a similar framework.
+Design PostgreSQL schemas and write efficient queries.
+Containerize services with Docker and help maintain our CI/CD pipeline.
+Deploy and monitor services running in the cloud.
+Write tests and participate in code review.
+
+What we are looking for
+Solid Python fundamentals and experience with Django or a comparable framework.
+Working knowledge of PostgreSQL or another relational database.
+Understanding of REST API design principles.
+Familiarity with Docker.
+A genuine interest in learning how production systems are operated, not just built.
+
+Nice to have
+Experience with GitHub Actions or another CI/CD tool.
+Any experience with AWS, GCP, or Azure.
+A deployed personal project you can talk through in an interview.

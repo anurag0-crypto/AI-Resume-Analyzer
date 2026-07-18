@@ -1,0 +1,23 @@
+Data Scientist, Entry Level, Ledgerly
+
+About the role
+Ledgerly is a fintech company building tools for small business lending. You will work with our risk team to build and improve the models that help decide loan terms. This is a hands on role with real ownership from day one.
+
+What you will do
+Build and evaluate classification models for credit risk.
+Clean and explore messy transactional data using SQL and Python.
+Communicate findings clearly to non technical stakeholders.
+Support experiments and help design simple A/B tests.
+Help move a model from a notebook into a lightweight deployed service.
+
+What we are looking for
+Bachelor's degree in a quantitative field, or equivalent experience.
+Strong Python skills, pandas and scikit learn or similar.
+Solid SQL for querying and joining production tables.
+Understanding of classification metrics beyond plain accuracy.
+Clear written and verbal communication.
+
+Nice to have
+Experience with gradient boosted models such as XGBoost or LightGBM.
+Experience building a dashboard in Power BI or Tableau.
+Any experience deploying a model behind an API.
